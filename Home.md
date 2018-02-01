@@ -1,0 +1,2 @@
+Welcome to the WebDevClass wiki!
+I'm putting this here as a place to take notes, So just create your own page(s) and take notes to your hearts content. Sharing and reading each other's notes, asking questions, etc, is a great way to put our heads together!
