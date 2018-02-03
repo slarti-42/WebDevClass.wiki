@@ -1,4 +1,4 @@
-##Resources
+## Resources
 
 great CSS resource: css-tricks.com
 
@@ -13,7 +13,7 @@ great resource for fonts,  can be easily added to your website with google api l
 
 
 
-##CSS Cheat Sheet
+## CSS Cheat Sheet
 
 Reference:
 *https://www.w3schools.com/cssref/css_selectors.asp
@@ -47,7 +47,7 @@ What seletors win out in the cascade depends on:
 -Importance
 -Source Order
 
-##Text and Font
+## Text and Font
 text-decoration:: (underline or line-through)
 text-tranform: :uppercase or lowercase
 line-height: (number of pixels spacing between lines)
@@ -60,14 +60,14 @@ Or, you can include google font.
 fonts.google.com
 There are directions with the font for including downloading the file with the website. This does slow down your site slightly because it has to download that font before loading the site 
 
-##Images
+## Images
 <img src="URL" width="200px" height="200px" style="float: right">
 float allows image to float right or left and let text wrap. Use only with images in general
 After using float use: 
 clear:both;
 or everything will keep floating and wrapping for the remainder of the site
 
-##Box Model
+## Box Model
 ![Box Model](https://www.washington.edu/accesscomputing/webd2/student/unit3/images/boxmodel.gif)
 
 /*this will display objects in the element in a row*/
@@ -82,7 +82,7 @@ padding: 5px 100px 5px 100px;
 margin: 20px;
 /*same thing where you can do top right bottom and left respectively*/
 
-##px vs em vs rem
+## px vs em vs rem
 font size can be in px (pixels) as we've seen already. 
 We can also use em to mean how many times the size of the containing element. 
 Example: 
